@@ -6,3 +6,13 @@
 # Release archives and Python caches
 *.zip
 __pycache__/
+
+# Generators and their reports stay local (not distributed, not versioned)
+/tools/
+/tabella_corrispondenza.*
+
+# Unity project for prop placement (local, like TantaresIVAExpansion)
+/UnityProject/
+
+# release zip config for 000_MASTER/tools/make_release.py (local)
+release.json
