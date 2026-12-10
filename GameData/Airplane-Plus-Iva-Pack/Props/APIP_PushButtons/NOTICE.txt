@@ -5,3 +5,9 @@ Switch_PUSH_Icons.dds is ASET's Switch_PUSH_Icons with two cells redrawn (ENGINE
 Attribution-NonCommercial-ShareAlike 3.0 Unported License: these files keep that licence.
 More info: http://creativecommons.org/licenses/by-nc-sa/3.0/
 Source: https://forum.kerbalspaceprogram.com/index.php?/topic/211905-1125-181-aset-consolidated-avionics-props-iva-packs/
+
+APIP_PushButtons.cfg is not covered by the pack's CC BY-NC-SA 4.0 licence.
+It is written on the pattern of the prop configs of MOARdV's Avionics Systems
+(Copyright (c) 2016-2019 MOARdV; prop configs licensed CC BY-SA 4.0), so it is licensed
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Source of the originals: https://github.com/MOARdV/AvionicsSystems
