@@ -1,39 +1,110 @@
-Dependencies:
+# Airplane Plus IVA Pack
 
-Airplane Plus: https://forum.kerbalspaceprogram.com/index.php?/topic/140262-14x-18x-airplane-plus-r264-fixed-issuesgithub-is-up-to-date-dec-21-2019/
+Functional IVAs for all 19 cockpits of [Airplane Plus](https://github.com/net-lisias-ksp/AirplanePlus),
+for Kerbal Space Program 1.12.x. Each IVA is built on the Airplane Plus cockpit interior, with
+[ASET](https://github.com/StoneBlue/ASET-Consolidated-Props) props driven by
+[MOARdV's Avionics Systems](https://github.com/FirstPersonKSP/AvionicsSystems) (MAS): multifunction
+displays, HSI, working switches, lamps and gauges.
 
-ASET Props Pack: https://forum.kerbalspaceprogram.com/index.php?/topic/116430-aset-props-pack-v15-for-the-modders-who-create-iva/
+Originally made by Thilen03 (versions 1.1–1.4, five cockpits), now maintained by Rjoande.
 
-ASET Avionics: https://forum.kerbalspaceprogram.com/index.php?/topic/116479-aset-avionics-pack-v-21-for-the-modders-who-create-iva/
+<!-- Screenshots: replace each TODO with the uploaded image URL. -->
+![MK1 Business Cockpit](TODO)
+![MK1 Supersonic Cockpit](TODO)
+![Size 2 Commercial Cockpit](TODO)
+![Size 2 Non-Commercial Cockpit](TODO)
+![Mk3 Cargo Cockpit](TODO)
+![MK3S1.5 Viewer's Cockpit](TODO)
 
-Module Manager: https://forum.kerbalspaceprogram.com/index.php?/topic/50533-18x-112x-module-manager-421-august-1st-2021-locked-inside-edition/
+## How to use
 
-Toolbar Controller: https://forum.kerbalspaceprogram.com/index.php?/topic/169509-112x-toolbar-controller-for-modders/
+The pack does not replace the default IVA of any cockpit. In the editor, right-click the cockpit and
+use the IVA switch in the part menu (added by Reviva) to pick **APIP**. The choice is saved with the
+vessel.
 
-Click Through Blocker: https://forum.kerbalspaceprogram.com/index.php?/topic/170747-112x-click-through-blocker-new-dependency/
+## Cockpits
 
-Raster Prop Monitor: https://forum.kerbalspaceprogram.com/index.php?/topic/190737-18x-112x-rasterpropmonitor-adopted/ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+| Cockpit | IVA |
+|---|---|
+| MK1 Non-Commercial Cockpit | from 1.4, now on MAS |
+| MK1 Inline Non-Commercial Cockpit | new in 1.5.0 |
+| MK1 Business Cockpit | new in 1.5.0 |
+| MK1 Viewer's Cockpit | from 1.4, now on MAS |
+| MK1 Viewer's Cockpit II | new in 1.5.0 |
+| MK1 Caged Inline Cockpit | new in 1.5.0 |
+| MK1/0 Caged Inline Cockpit | new in 1.5.0 |
+| MK1 Supersonic Cockpit | new in 1.5.0 |
+| Mk2 Non-Commercial Cockpit | new in 1.5.0 |
+| Mk2/Object 1.44 Non-Commercial Cockpit | new in 1.5.0 |
+| Size 1.5 Cockpit | from 1.4, now on MAS |
+| Size 2 Commercial Cockpit | new in 1.5.0 |
+| Size 2 Droopnose Cockpit | new in 1.5.0 |
+| Size 2 Viewer's Cockpit | new in 1.5.0 |
+| Size 2 Viewer's Cockpit II | new in 1.5.0 |
+| Size 2 Non-Commercial Cockpit | new in 1.5.0 |
+| Mk3 Cargo Cockpit | new in 1.5.0 |
+| MK3S1 Cockpit | from 1.4, now on MAS |
+| MK3S1.5 Viewer's Cockpit | from 1.4, now on MAS |
 
-Installation:
+## Dependencies
 
-Place the downloaded file inside the GameData folder & Replace any existing files as well as install all dependencies.
+- [Airplane Plus](https://github.com/net-lisias-ksp/AirplanePlus/releases)
+- [ASET Consolidated Props Pack](https://github.com/StoneBlue/ASET-Consolidated-Props/releases)
+- [ASET Consolidated Avionics Pack](https://github.com/StoneBlue/ASET-Consolidated-Avionics/releases)
+- [MOARdV's Avionics Systems](https://github.com/FirstPersonKSP/AvionicsSystems/releases)
+- [Reviva](https://github.com/FirstPersonKSP/reviva/releases)
+- [B9 Part Switch](https://github.com/blowfishpro/B9PartSwitch/releases)
+- [Module Manager](https://github.com/sarbian/ModuleManager/releases)
 
-Combatibility:
+RasterPropMonitor is not needed by the pack (ASET may still install it as its own dependency).
 
-1.12.3 Tested, Earlier versions unsure - try at own risk
+Supported: [FreeIva](https://github.com/FirstPersonKSP/FreeIva/releases), which covers all
+cockpits except the MK1 Non-Commercial and MK1 Inline Non-Commercial.
 
+## Installation
 
-MK1 Buisness Cockpit, Real world counterpart - Bombardier 6500
-![alt text](https://i.imgur.com/XBcKHPB.png)
+Copy `GameData/Airplane-Plus-Iva-Pack` into the `GameData` folder of KSP and install the
+dependencies. When updating from 1.4, delete the old `Airplane-Plus-Iva-Pack` folder first.
 
-MK3S1 Cockpit, Real world counterpart - Cessna 170
-![alt text](https://i.imgur.com/FVce4eP.png)
+## Sending logs and screenshots
 
-MK1 Non-Commercial Cockpit, Real world counterpart - F-18 Super Hornet Cockpit
-![alt text](https://i.imgur.com/tf2yKcd.png)
+If a bug is hard to describe, files help more than words. Zip them and upload
+the archive here — no account needed:
 
-MK1 Viewer's Cockpit, Real world counterpart - Bell 206
-![alt text](https://i.imgur.com/Jqk0rP3.png)
+**https://www.dropbox.com/request/3yix5g4b6kxagxwebn10**
 
-MK3S1.5 Cockpit, Real world counterpart - Bell U-H1
-![alt text](https://i.imgur.com/4mBVFhR.png)
+Name the zip `<ModName>_<issue number or forum nick>.zip`, with
+`Airplane-Plus-Iva-Pack` as the mod name (for example
+`Airplane-Plus-Iva-Pack_issue12.zip`), and mention it in your issue or forum post.
+
+Useful files, in order of importance:
+
+- `KSP.log`, in the KSP folder;
+- `Player.log`:
+  - Windows: `%USERPROFILE%\AppData\LocalLow\Squad\Kerbal Space Program\Player.log`
+  - Linux: `~/.config/unity3d/Squad/Kerbal Space Program/Player.log`
+  - macOS: `~/Library/Logs/Unity/Player.log`
+- `GameData/ModuleManager.ConfigCache`: the IVAs are selected through Reviva
+  patches, so it shows which IVA each cockpit actually gets;
+- screenshots of the IVA (F1, saved in `Screenshots/`), with the name of the
+  cockpit and the IVA chosen in the part menu;
+- the `.craft` file, if the problem only shows up on a specific vessel.
+
+Please reproduce the problem in a fresh game session first, then quit KSP
+before zipping, so the logs are complete.
+
+**Privacy.** Logs contain the paths of your KSP install, which on Windows
+usually include your user name. Edit them out if you prefer; it does not
+affect the diagnosis. Dropbox asks for a name and an email before uploading:
+a nickname is fine. Files are deleted once the issue is closed.
+
+## Credits and license
+
+- Thilen03, author of the original pack.
+- blackheart612, author of Airplane Plus: cockpit interiors and the IVA textures of the 1.4 cockpits.
+- Alexustas and Stone Blue, ASET props; MOARdV and the FirstPersonKSP maintainers, Avionics Systems;
+  the RasterPropMonitor authors, HUD and EVA handle models.
+
+The pack is licensed [CC BY-NC-SA 4.0](LICENSE). Some folders keep the license of the files they
+come from (ASET CC BY-NC-SA 3.0, Avionics Systems prop configs CC BY-SA 4.0, RasterPropMonitor
+GPL-3.0): each has a `NOTICE.txt`, and the exceptions are listed in [LICENSE](LICENSE).
