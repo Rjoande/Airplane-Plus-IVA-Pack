@@ -3,13 +3,25 @@ Airplane Plus IVA Pack
 Copyright (c) 2022 Thilen03
 Copyright (c) 2026 Rjoande
 
-All files in this repository and in the released packages are licensed
-under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
-International License (CC BY-NC-SA 4.0), full text below.
+Unless a NOTICE.txt in the same folder says otherwise, the files in this
+repository and in the released packages are licensed under the Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0), full text below.
 
 The IVA textures (*ivatex.dds) and the cockpit interior models referenced
 by the configs are (c) blackheart612, from Airplane Plus, and are used
 under the same CC BY-NC-SA 4.0 license.
+
+Exceptions, each described by the NOTICE.txt in its folder:
+
+- Props/APIP_SignalLamps, APIP_IndicatorCircular, APIP_PushButtons,
+  APIP_Toggles: the prop configs follow MOARdV's Avionics Systems prop
+  configs and are licensed CC BY-SA 4.0;
+- Props/APIP_PushButtons: model and textures from ASET Props,
+  CC BY-NC-SA 3.0;
+- Props/APIP_BasicHUD, Props/APIP_EVA_CockpitHandle: models and textures
+  from RasterPropMonitor, GPL-3.0; their configs are adapted from Avionics
+  Systems, CC BY-SA 4.0.
 
 =======================================================================
 
