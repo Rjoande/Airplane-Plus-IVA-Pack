@@ -1,4 +1,4 @@
-# Airplane Plus IVA Pack Repacked
+# Airplane Plus IVA Repacked
 
 Functional IVAs for all 19 cockpits of [Airplane Plus](https://github.com/net-lisias-ksp/AirplanePlus),
 for Kerbal Space Program 1.12.x. Each IVA is built inside the Airplane Plus cockpit interior and filled
