@@ -1,4 +1,4 @@
-# Airplane Plus IVA Pack
+# Airplane Plus IVA Pack Repacked
 
 Functional IVAs for all 19 cockpits of [Airplane Plus](https://github.com/net-lisias-ksp/AirplanePlus),
 for Kerbal Space Program 1.12.x. Each IVA is built inside the Airplane Plus cockpit interior and filled
@@ -15,7 +15,8 @@ its maintenance.
 Version 1.5.0 is the first release since then. It brings the five original IVAs up to date by moving
 them to Avionics Systems, and expands the pack with IVAs for the 14 cockpits that had none, so every
 Airplane Plus cockpit now has one. I will keep maintaining the pack: bug reports and suggestions are
-welcome on the [issue tracker](https://github.com/Rjoande/Airplane-Plus-IVA-Pack/issues).
+welcome on the [forum thread](https://forum.kerbalspaceprogram.com/topic/232330-112x-airplane-plus-iva-repacked-functional-mas-ivas-for-all-19-airplane-plus-cockpits/) or the
+[issue tracker](https://github.com/Rjoande/Airplane-Plus-IVA-Pack/issues).
 
 ![MK1 Business Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk1-business.jpg)
 ![MK1 Supersonic Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk1-supersonic.jpg)
