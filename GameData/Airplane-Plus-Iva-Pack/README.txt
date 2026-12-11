@@ -8,13 +8,12 @@ displays, HSI, working switches, lamps and gauges.
 
 Originally made by Thilen03 (versions 1.1–1.4, five cockpits), now maintained by Rjoande.
 
-<!-- Screenshots: replace each TODO with the uploaded image URL. -->
-![MK1 Business Cockpit](TODO)
-![MK1 Supersonic Cockpit](TODO)
-![Size 2 Commercial Cockpit](TODO)
-![Size 2 Non-Commercial Cockpit](TODO)
-![Mk3 Cargo Cockpit](TODO)
-![MK3S1.5 Viewer's Cockpit](TODO)
+![MK1 Business Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk1-business.jpg)
+![MK1 Supersonic Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk1-supersonic.jpg)
+![Size 2 Commercial Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/size2-commercial.jpg)
+![Size 2 Non-Commercial Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/size2-non-commercial.jpg)
+![Mk3 Cargo Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk3-cargo.jpg)
+![MK3S1.5 Viewer's Cockpit](https://raw.githubusercontent.com/Rjoande/Airplane-Plus-IVA-Pack/main/docs/images/mk3s15-viewers.jpg)
 
 ## How to use
 
