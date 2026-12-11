@@ -2,6 +2,8 @@
 
 ## v1.5.0
 
+First release since the pack changed maintainer: the five original IVAs move to Avionics Systems and every Airplane Plus cockpit now has an IVA.
+
 ### Added
 - IVAs for 14 more Airplane Plus cockpits: all 19 Airplane Plus cockpits now have one.
 - Every IVA of the pack is an option in the part menu (Reviva subtype `APIP`); the cockpit's default IVA is left unchanged.
