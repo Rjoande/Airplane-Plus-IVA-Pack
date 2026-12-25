@@ -2,8 +2,6 @@
 
 [![Version](https://img.shields.io/github/v/release/Rjoande/Airplane-Plus-IVA-Pack?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/Airplane-Plus-IVA-Pack/releases)
 
-# Airplane Plus IVA Repacked
-
 Functional IVAs for all 19 cockpits of [Airplane Plus](https://github.com/net-lisias-ksp/AirplanePlus),
 for Kerbal Space Program 1.12.x. Each IVA is built inside the Airplane Plus cockpit interior and filled
 with [ASET](https://github.com/StoneBlue/ASET-Consolidated-Props) props driven by
